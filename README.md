@@ -1,1 +1,1 @@
-# git-lab-practice.
+# git-lab-practice is cool.
